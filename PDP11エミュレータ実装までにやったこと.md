@@ -13,7 +13,7 @@
 
 ### 出力例
 
-    R0     R1     R2     R3     R4     R5     SP     PSW    PRE-MODE NOW-MODE PRI TRAP NZVC PC     INST   DISASM
+    R0     R1     R2     R3     R4     R5     SP     PSW    NOW-MODE PRE-MODE PRI TRAP NZVC PC     INST   DISASM
     044502 141642 140126 030000 074426 141616 141604 030300 0        3        6   0    ---- 002666 000207 rts pc
 
 ### メモ
