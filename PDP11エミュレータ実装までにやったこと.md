@@ -7,6 +7,7 @@
 * 逆アセンブル結果（可能であれば）
 
 出力例
+
     R0     R1     R2     R3     R4     R5     SP     PSW    PRI PRE-MODE NOW-MODE  ZNCV PC     INST   DISASM
     044502 141642 140126 030000 074426 141616 141604 030300 0   3        6         ---- 002666:000207 rts pc
 
