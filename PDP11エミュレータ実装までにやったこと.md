@@ -68,12 +68,14 @@
 
 ### 注意
 
-フラグの設定の書き方が資料によって異なるので注意すること。
-「マイクロコードとメモリ」で、"cleared otherwise"が省略されている場合がある。
+フラグの設定の書き方が資料によって異なるので注意すること。「マイクロコードとメモリ」で、"cleared otherwise"が省略されている場合がある。
+
 「マイクロコードとメモリ」
+
 > Z:結果が0の場合にセットされる。
 
 「PDP-11 Processor Handbook」
+
 > Z: set if result = 0; cleared otherwise
 
 ### DIV命令
